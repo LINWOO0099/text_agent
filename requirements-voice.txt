@@ -1,0 +1,18 @@
+# Text Agent - Voice Requirements
+# Text-to-Speech and Speech-to-Text
+
+# Core server dependencies
+flask>=2.3.0
+requests>=2.31.0
+flask-cors>=4.0.0
+flask-limiter>=3.5.0
+python-dotenv>=1.0.0
+
+# Text-to-Speech
+gTTS>=2.3.0           # Google Text-to-Speech
+
+# Speech-to-Text (optional, for voice input)
+SpeechRecognition>=3.10.0
+
+# Audio processing
+pydub>=0.25.1         # Audio file manipulation

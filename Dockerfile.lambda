@@ -1,0 +1,16 @@
+# Text Agent - Lambda Deployment Package Builder
+# Build deployment package for AWS Lambda
+
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install dependencies
+COPY requirements-lambda.txt .
+RUN pip install --no-cache-dir -r requirements-lambda.txt -t ./package
+
+# Copy Lambda function
+COPY lambda_function.py ./package/
+
+# Create deployment zip (optional, can also zip manually)
+CMD ["sh", "-c", "cd package && zip -r /app/lambda-deployment.zip . && echo 'Deployment package created: /app/lambda-deployment.zip'"]

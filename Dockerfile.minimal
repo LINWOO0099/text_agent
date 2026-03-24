@@ -1,0 +1,17 @@
+# Text Agent - Minimal Docker Image
+# Ultra-lightweight for simple CLI usage
+
+FROM python:3.11-alpine
+
+WORKDIR /app
+
+# Minimal dependencies
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy application
+COPY text_agent.py .
+
+# Run interactively or with command
+ENTRYPOINT ["python", "text_agent.py"]
+CMD []

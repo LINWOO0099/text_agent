@@ -1,0 +1,11 @@
+# Text Agent - Core Requirements
+# No audio dependencies - server friendly!
+
+# Standard library modules used:
+# - datetime (built-in)
+# - re (built-in)
+# - logging (built-in)
+# - sys (built-in)
+
+# Optional: For enhanced functionality
+requests>=2.31.0      # HTTP requests for web integrations

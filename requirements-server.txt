@@ -1,0 +1,16 @@
+# Text Agent - Server/API Requirements
+# For running as Flask REST API server
+
+# Core dependencies
+flask>=2.3.0          # Web framework
+requests>=2.31.0      # HTTP requests
+
+# API enhancements
+flask-cors>=4.0.0     # Cross-Origin Resource Sharing
+flask-limiter>=3.5.0  # Rate limiting for API endpoints
+
+# Production server (optional, for gunicorn instead of Werkzeug)
+gunicorn>=21.2.0      # Production WSGI server
+
+# Environment configuration
+python-dotenv>=1.0.0  # Load environment variables from .env file

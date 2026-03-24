@@ -1,0 +1,387 @@
+{
+  "global": {
+    "google": {
+      "url": "https://google.com",
+      "aliases": ["search", "goog"],
+      "category": "search"
+    },
+    "youtube": {
+      "url": "https://youtube.com",
+      "aliases": ["yt", "video"],
+      "category": "video"
+    },
+    "facebook": {
+      "url": "https://facebook.com",
+      "aliases": ["fb", "book"],
+      "category": "social"
+    },
+    "instagram": {
+      "url": "https://instagram.com",
+      "aliases": ["insta", "ig"],
+      "category": "social"
+    },
+    "twitter": {
+      "url": "https://x.com",
+      "aliases": ["x", "tweet"],
+      "category": "social"
+    },
+    "reddit": {
+      "url": "https://reddit.com",
+      "aliases": ["red"],
+      "category": "social"
+    },
+    "wikipedia": {
+      "url": "https://wikipedia.org",
+      "aliases": ["wiki"],
+      "category": "reference"
+    },
+    "amazon": {
+      "url": "https://amazon.com",
+      "aliases": ["shop", "shopping"],
+      "category": "shopping"
+    },
+    "github": {
+      "url": "https://github.com",
+      "aliases": ["gh", "git"],
+      "category": "development"
+    },
+    "linkedin": {
+      "url": "https://linkedin.com",
+      "aliases": ["li", "work"],
+      "category": "professional"
+    },
+    "tiktok": {
+      "url": "https://tiktok.com",
+      "aliases": ["tt"],
+      "category": "video"
+    },
+    "netflix": {
+      "url": "https://netflix.com",
+      "aliases": ["nf", "stream"],
+      "category": "entertainment"
+    },
+    "weather": {
+      "url": "https://weather.com",
+      "aliases": ["forecast"],
+      "category": "utility"
+    },
+    "maps": {
+      "url": "https://maps.google.com",
+      "aliases": ["map", "navigation"],
+      "category": "utility"
+    },
+    "chatgpt": {
+      "url": "https://chat.openai.com",
+      "aliases": ["gpt", "ai", "chat"],
+      "category": "ai"
+    },
+    "whatsapp": {
+      "url": "https://web.whatsapp.com",
+      "aliases": ["wa", "message"],
+      "category": "communication"
+    },
+    "telegram": {
+      "url": "https://web.telegram.org",
+      "aliases": ["tg"],
+      "category": "communication"
+    },
+    "discord": {
+      "url": "https://discord.com",
+      "aliases": ["disc"],
+      "category": "communication"
+    },
+    "spotify": {
+      "url": "https://spotify.com",
+      "aliases": ["music"],
+      "category": "music"
+    },
+    "pinterest": {
+      "url": "https://pinterest.com",
+      "aliases": ["pin"],
+      "category": "social"
+    }
+  },
+  "regional": {
+    "china": {
+      "baidu": {
+        "url": "https://www.baidu.com",
+        "aliases": ["百度", "搜索"],
+        "category": "search"
+      },
+      "weibo": {
+        "url": "https://weibo.com",
+        "aliases": ["微博"],
+        "category": "social"
+      },
+      "wechat": {
+        "url": "https://wx.qq.com",
+        "aliases": ["微信", "weixin"],
+        "category": "communication"
+      },
+      "bilibili": {
+        "url": "https://www.bilibili.com",
+        "aliases": ["哔哩哔哩", "哔哩"],
+        "category": "video"
+      },
+      "youku": {
+        "url": "https://www.youku.com",
+        "aliases": ["优酷"],
+        "category": "video"
+      },
+      "taobao": {
+        "url": "https://www.taobao.com",
+        "aliases": ["淘宝"],
+        "category": "shopping"
+      },
+      "jd": {
+        "url": "https://www.jd.com",
+        "aliases": ["京东", "jingdong"],
+        "category": "shopping"
+      },
+      "qq": {
+        "url": "https://im.qq.com",
+        "aliases": ["腾讯 QQ"],
+        "category": "communication"
+      },
+      "douyin": {
+        "url": "https://www.douyin.com",
+        "aliases": ["抖音"],
+        "category": "video"
+      },
+      "zhihu": {
+        "url": "https://www.zhihu.com",
+        "aliases": ["知乎"],
+        "category": "reference"
+      }
+    },
+    "india": {
+      "jiosaavn": {
+        "url": "https://www.jiosaavn.com",
+        "aliases": ["saavn", "hindi music"],
+        "category": "music"
+      },
+      "hotstar": {
+        "url": "https://www.hotstar.com",
+        "aliases": ["disney", "star"],
+        "category": "entertainment"
+      },
+      "flipkart": {
+        "url": "https://www.flipkart.com",
+        "aliases": ["shop india"],
+        "category": "shopping"
+      },
+      "paytm": {
+        "url": "https://paytm.com",
+        "aliases": ["payment"],
+        "category": "finance"
+      },
+      "sharechat": {
+        "url": "https://sharechat.com",
+        "aliases": ["share chat"],
+        "category": "social"
+      },
+      "mxplayer": {
+        "url": "https://www.mxplayer.in",
+        "aliases": ["mx"],
+        "category": "video"
+      }
+    },
+    "russia": {
+      "yandex": {
+        "url": "https://yandex.ru",
+        "aliases": ["яндекс", "search russia"],
+        "category": "search"
+      },
+      "vk": {
+        "url": "https://vk.com",
+        "aliases": ["vkontakte", "вконтакте"],
+        "category": "social"
+      },
+      "ok": {
+        "url": "https://ok.ru",
+        "aliases": ["odnoklassniki"],
+        "category": "social"
+      },
+      "telegram_ru": {
+        "url": "https://web.telegram.org",
+        "aliases": ["tg ru"],
+        "category": "communication"
+      },
+      "rutube": {
+        "url": "https://rutube.ru",
+        "aliases": ["рутюб"],
+        "category": "video"
+      }
+    },
+    "japan": {
+      "yahoo_jp": {
+        "url": "https://www.yahoo.co.jp",
+        "aliases": ["yahoo japan", "ヤフー"],
+        "category": "search"
+      },
+       "moon": {
+        "url": "https://students.masaischool.com/",
+        "aliases": ["ライン"],
+        "category": "search"
+      },
+      "niconico": {
+        "url": "https://www.nicovideo.jp",
+        "aliases": ["ニコニコ", "nico"],
+        "category": "video"
+      },
+      "rakuten": {
+        "url": "https://www.rakuten.co.jp",
+        "aliases": ["楽天"],
+        "category": "shopping"
+      },
+      "twitch_jp": {
+        "url": "https://www.twitch.tv",
+        "aliases": ["twitch japan"],
+        "category": "video"
+      }
+    },
+    "korea": {
+      "naver": {
+        "url": "https://www.naver.com",
+        "aliases": ["네이버"],
+        "category": "search"
+      },
+      "daum": {
+        "url": "https://www.daum.net",
+        "aliases": ["다음"],
+        "category": "search"
+      },
+      "kakao": {
+        "url": "https://www.kakaocorp.com",
+        "aliases": ["카카오", "kakao talk"],
+        "category": "communication"
+      },
+      "coupang": {
+        "url": "https://www.coupang.com",
+        "aliases": ["쿠팡"],
+        "category": "shopping"
+      },
+      "afreeca": {
+        "url": "https://www.afreecatv.com",
+        "aliases": ["아프리카 TV"],
+        "category": "video"
+      }
+    },
+    "brazil": {
+      "mercadolivre": {
+        "url": "https://www.mercadolivre.com.br",
+        "aliases": ["mercado livre", "mercadolibre"],
+        "category": "shopping"
+      },
+      "globo": {
+        "url": "https://www.globo.com",
+        "aliases": ["globo news"],
+        "category": "news"
+      },
+      "uol": {
+        "url": "https://www.uol.com.br",
+        "aliases": ["uol news"],
+        "category": "news"
+      }
+    },
+    "germany": {
+      "web_de": {
+        "url": "https://www.web.de",
+        "aliases": ["web.de"],
+        "category": "email"
+      },
+      "gmx": {
+        "url": "https://www.gmx.net",
+        "aliases": ["gmx mail"],
+        "category": "email"
+      },
+      "zalando": {
+        "url": "https://www.zalando.de",
+        "aliases": ["zalando shop"],
+        "category": "shopping"
+      }
+    },
+    "france": {
+      "leboncoin": {
+        "url": "https://www.leboncoin.fr",
+        "aliases": ["le bon coin"],
+        "category": "shopping"
+      },
+      "allocine": {
+        "url": "https://www.allocine.fr",
+        "aliases": ["allo cine"],
+        "category": "entertainment"
+      }
+    },
+    "southeast_asia": {
+      "grab": {
+        "url": "https://www.grab.com",
+        "aliases": ["grab app"],
+        "category": "utility"
+      },
+      "shopee": {
+        "url": "https://shopee.sg",
+        "aliases": ["shoppee"],
+        "category": "shopping"
+      },
+      "lazada": {
+        "url": "https://www.lazada.com",
+        "aliases": [],
+        "category": "shopping"
+      },
+      "gojek": {
+        "url": "https://www.gojek.com",
+        "aliases": [],
+        "category": "utility"
+      }
+    },
+    "middle_east": {
+      "noon": {
+        "url": "https://www.noon.com",
+        "aliases": [],
+        "category": "shopping"
+      },
+      "careem": {
+        "url": "https://www.careem.com",
+        "aliases": [],
+        "category": "utility"
+      }
+    },
+    "africa": {
+      "jumia": {
+        "url": "https://www.jumia.com",
+        "aliases": [],
+        "category": "shopping"
+      },
+      "mtn": {
+        "url": "https://www.mtn.com",
+        "aliases": [],
+        "category": "telecom"
+      }
+    }
+  },
+  "categories": [
+    "search",
+    "social",
+    "video",
+    "music",
+    "shopping",
+    "communication",
+    "entertainment",
+    "news",
+    "reference",
+    "development",
+    "professional",
+    "utility",
+    "finance",
+    "ai",
+    "email",
+    "telecom"
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2026-03-21",
+    "total_platforms": 68,
+    "regions": ["china", "india", "russia", "japan", "korea", "brazil", "germany", "france", "southeast_asia", "middle_east", "africa"]
+  }
+}

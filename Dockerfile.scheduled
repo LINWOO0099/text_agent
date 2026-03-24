@@ -1,0 +1,21 @@
+# Text Agent - Scheduled Tasks Dockerfile
+
+FROM python:3.11-slim
+
+WORKDIR /app
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1
+
+COPY requirements-scheduled.txt .
+RUN pip install --no-cache-dir -r requirements-scheduled.txt
+
+COPY scheduled_agent.py .
+COPY text_agent.py .
+
+RUN adduser --disabled-password --gecos '' appuser && \
+    chown -R appuser:appuser /app
+USER appuser
+
+CMD ["python", "scheduled_agent.py"]

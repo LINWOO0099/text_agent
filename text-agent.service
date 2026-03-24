@@ -1,0 +1,33 @@
+[Unit]
+Description=Text-Based Voice Agent API Server
+Documentation=https://github.com/yourusername/text-agent
+After=network.target
+
+[Service]
+Type=simple
+User=youruser
+Group=youruser
+WorkingDirectory=/opt/text-agent
+
+# Environment variables
+Environment="PATH=/opt/text-agent/venv/bin"
+EnvironmentFile=-/opt/text-agent/.env
+
+# Main process
+ExecStart=/opt/text-agent/venv/bin/python server_agent.py
+
+# Restart policy
+Restart=always
+RestartSec=10
+
+# Security hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/text-agent/logs
+
+# Resource limits
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,11 @@
+# Text Agent - Scheduled Tasks Requirements
+# For running automated tasks on a schedule
+
+# Core dependencies
+requests>=2.31.0      # HTTP requests for web integrations
+
+# Scheduling
+schedule>=1.2.0       # Job scheduling (cron-like functionality)
+
+# Environment configuration
+python-dotenv>=1.0.0  # Load environment variables from .env file

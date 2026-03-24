@@ -1,0 +1,10 @@
+# Text Agent - AWS Lambda Requirements
+# Minimal dependencies for serverless deployment
+
+# Lambda runtime includes most standard library
+# Only add external dependencies if needed
+
+# Optional: For external API calls
+requests>=2.31.0
+
+# Note: Flask and other heavy packages are NOT needed for Lambda

@@ -1,0 +1,53 @@
+# Text Agent - Docker Compose Configuration
+# Multi-service deployment
+
+version: '3.8'
+
+services:
+  # Main API server
+  text-agent-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: text-agent-api
+    ports:
+      - "5000:5000"
+    environment:
+      - AGENT_HOST=0.0.0.0
+      - AGENT_PORT=5000
+      - AGENT_DEBUG=false
+      - FLASK_ENV=production
+    volumes:
+      - ./logs:/app/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - text-agent-network
+
+  # Scheduled tasks runner
+  text-agent-scheduler:
+    build:
+      context: .
+      dockerfile: Dockerfile.scheduled
+    container_name: text-agent-scheduler
+    environment:
+      - TZ=UTC
+    volumes:
+      - ./logs:/app/logs
+    restart: unless-stopped
+    depends_on:
+      - text-agent-api
+    networks:
+      - text-agent-network
+
+networks:
+  text-agent-network:
+    driver: bridge
+
+volumes:
+  logs:

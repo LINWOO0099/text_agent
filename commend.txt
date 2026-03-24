@@ -1,0 +1,14 @@
+open suggest	Show platform suggestions
+open <region>	Show platforms in a region
+region <name>	Set your preferred region
+platform stats	Show most opened platforms
+open <name>	Auto-suggests if name is partial
+
+app notepad          # Opens Notepad
+app calculator       # Opens Calculator
+app paint            # Opens Paint
+app explorer         # Opens File Explorer
+apps                 # Lists all available apps
+
+
+python text_agent.py
